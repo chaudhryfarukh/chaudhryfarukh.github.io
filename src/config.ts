@@ -10,8 +10,8 @@ export const contact = {
   github: "https://github.com/chaudhryfarukh",
 };
 
-/** The colours visitors see first. The menu button and the footer let them switch; set showPalettes to false to hide both. */
-export const defaultPalette: PaletteName = "titanium";
+/** The colours visitors see first. If you change it, also change data-palette and theme-color at the top of index.html. The menu button and the footer let them switch; set showPalettes to false to hide both. */
+export const defaultPalette: PaletteName = "light";
 export const showPalettes = true;
 
 /** The metal cursor with a light trail, for visitors with a mouse. Set to false for the normal cursor. */
